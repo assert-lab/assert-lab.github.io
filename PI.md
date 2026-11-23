@@ -107,7 +107,7 @@ description: "Dr. Soneya Binta Hossain, Assistant Professor of Computer Science 
         <h4 class="subhead">Institutional and community service</h4>
         <ul class="plain">
           <li><strong>Ph.D. Admissions Committee</strong>, UTD CS, Fall 2025–present.</li>
-          <li><strong>Course Coordinator</strong>, CS/CE/SE 3354 Software Engineering, UTD, Fall 2025–present.</li>
+          <li><strong>Course Coordinator</strong>, CS/CE/SE 3354 Software Engineering, UTD, Fall 2025–Summer 2026.</li>
         </ul>
       </section>
 
