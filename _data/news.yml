@@ -7,7 +7,14 @@
 # `text` (full version, shown on the News page) may contain HTML (links, <strong>). Keep the `>-` and the
 # indentation exactly as shown.
 # ---------------------------------------------------------------
-
+- date: "Nov 2026"
+  year: 2026
+  short: "Dr. Hossain joins the ISSTA 2027 Program Committee"
+  text: >-
+    Dr. Hossain has accepted an invitation to serve on the Program
+    Committee of the 2027 ACM SIGSOFT International Symposium on
+    Software Testing and Analysis (ISSTA).
+    
 - date: "Nov 2026"
   year: 2026
   short: "Dr. Hossain gave a talk in the Grace series on Nov 17"
