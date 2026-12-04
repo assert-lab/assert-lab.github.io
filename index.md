@@ -57,16 +57,6 @@ description: "AS²ERT Lab (AI for Safe Software Engineering and Testing) at The 
         <img class="rgroup-fig" src="{{ '/assets/images/' | append: g.figure | relative_url }}" alt="" loading="lazy">
         <div class="rgroup-body">
           <h3>{{ g.title }}</h3>
-          <div class="tags">
-            {% assign areas = site.data.pub_areas | where: "group", g.key %}
-            {% for a in areas %}
-            {% assign items = site.data.publications | where: "area", a.key %}
-            {% for p in items %}
-            {% assign u = p.tag_url | default: p.links[0].url %}
-            {% if u %}<a class="tag{% if p.status %} tag-ongoing{% endif %}" href="{{ u }}" title="{{ p.title | escape }}">{{ p.tag }}</a>{% else %}<span class="tag tag-static" title="{{ p.title | escape }}">{{ p.tag }}</span>{% endif %}
-            {% endfor %}
-            {% endfor %}
-          </div>
         </div>
       </article>
       {% endfor %}
