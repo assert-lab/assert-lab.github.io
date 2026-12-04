@@ -228,13 +228,9 @@ strong { font-weight: 700; }
 .rgroups { max-width: none; display: grid; grid-template-columns: 1fr; gap: 14px; }
 .rgroup { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; align-items: start; padding: 18px; background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--orange); border-radius: 10px; }
 .rgroup-fig { width: 76px; height: 76px; object-fit: contain; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
-.rgroup h3 { margin: 0 0 10px; font-size: 1.3rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
-.rgroup .tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; }
-.rgroup .tag { padding: 5px 12px; font-size: 0.8125rem; font-weight: 600; line-height: 1.3; border-radius: 999px; background: #f7f3ec; border: 1px solid #e3dccf; color: var(--ink); text-decoration: none; transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s; }
-.rgroup a.tag:hover { background: var(--orange); border-color: var(--orange); color: #fff; transform: translateY(-1px); }
-.rgroup .tag-ongoing { background: #fff; border-style: dashed; border-color: #cdbfa8; }
+.rgroup h3 { margin: 0 0 10px; font-size: 1.3rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
 @media (min-width: 900px) {
-  .rgroups { grid-template-columns: 1.55fr 1fr 1fr; gap: 20px; align-items: stretch; }
+  .rgroups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
   .rgroup { display: block; padding: 22px 22px 24px; }
   .rgroup-fig { display: block; width: 112px; height: 112px; margin: 0 0 16px; }
   .rgroup h3 { margin-bottom: 12px; font-size: 1.5rem; }
@@ -392,7 +388,7 @@ figcaption { font-size: 0.875rem; }
 .hire-card a.hire-cta, .home-recent .home-more a, .home-research-head a, .team-page .person-feature .btn { display: inline-block; padding-top: 4px; padding-bottom: 4px; }
 
 /* research cards on the homepage are as tall as their content, with no empty space inside */
-.rgroups { align-items: start; }
+.rgroups { align-items: stretch; }
 
 /* Research page: area titles are now h2 (they were h3, which skipped a heading level) */
 .areas .area-text h2 { margin: 0 0 6px; font-family: var(--sans); font-size: 1.375rem; line-height: 1.2; font-weight: 700; letter-spacing: 0; color: var(--news-red); }
