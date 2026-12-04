@@ -9,7 +9,7 @@
 # ---------------------------------------------------------------
 - date: "Nov 2026"
   year: 2026
-  short: "Dr. Hossain joins the ISSTA 2027 Program Committee"
+  short: "Dr. Hossain joined the ISSTA 2027 Program Committee"
   text: >-
     Dr. Hossain has accepted an invitation to serve on the Program
     Committee of the 2027 ACM SIGSOFT International Symposium on
@@ -47,9 +47,16 @@
 
 - date: "Oct 2026"
   year: 2026
-  short: "ISSTA and SPLASH: Social Events Co-Chair and session chair"
+  short: "Dr. Hossain served as an organizer for ISSTA and SPLASH'26"
   text: >-
     Dr. Hossain attended ISSTA and SPLASH in Oakland, CA, serving as <a href="https://conf.researchr.org/profile/splash-issta-2026/soneyabintahossain">Social Events Co-Chair and a session chair for Tool Demonstrations</a>.
+
+
+- date: "Aug 2026"
+  year: 2026
+  short: "Sabit joined ASSERT Lab, welcome! "
+  text: >-
+    Ahsanul Ameen Sabit joined ASSERT Lab, welcome!.
 
 - date: "Jul 2026"
   year: 2026
